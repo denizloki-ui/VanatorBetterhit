@@ -1,12 +1,12 @@
 {
-    "version":  "3.2.4",
-    "tag":  "v3.2.4",
-    "name":  "Vanator Betterhit v3.2.4",
-    "release_notes":  "[Zorunlu / Mandatory] v3.2.4: Root CA sertifika rotasyonu + TLS zincir dogrulama + server manifest/mirror fallback",
-    "download_url":  "https://github.com/denizloki-ui/VanatorBetterhit/releases/download/v3.2.4/VanatorBetterhit_V3_Installer.exe",
+    "version":  "3.2.5",
+    "tag":  "v3.2.5",
+    "name":  "Vanator Betterhit v3.2.5",
+    "release_notes":  "[Zorunlu / Mandatory] v3.2.5: Updater MessageBeep kaldirildi ve local seal resync duzeltildi",
+    "download_url":  "https://github.com/denizloki-ui/VanatorBetterhit/releases/download/v3.2.5/VanatorBetterhit_V3_Installer.exe",
     "mirror_url":  "https://admin.vanatorkey.online/dl/VanatorBetterhit_V3_Installer.exe",
-    "sha256":  "2d3f3d4f233f6d485bf35f1e9262206350908a1a5b20f872ac0c97d64bd918e4",
-    "size":  120023464,
+    "sha256":  "42669b2b983051365c6346620ee1642bb0c3da96e47a3fa0e7b892209612cb67",
+    "size":  119968880,
     "mandatory":  true,
     "published_at":  "2026-12-29"
 }
